@@ -1,0 +1,22 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# TensorFlow
+*.h5
+
+# Node
+frontend/node_modules/
+
+# React
+frontend/dist/
+
+# VS Code
+.vscode/
+
+# Environment
+.env
+
+# macOS
+.DS_Store
